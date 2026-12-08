@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>卡池与角色投放方案</title>
+<style>
+  :root{--bg:#f6f7f9;--card:#fff;--t1:#1a1a1a;--t2:#5f6368;--line:#e3e5e8;--main:#257de0;--mainbg:#eef5fd;
+        --said:#257de0;--fact:#008a17;--sug:#8a5cd6;--guess:#8c8c8c;--none:#d9363e;}
+  *{box-sizing:border-box}
+  body{font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;background:var(--bg);color:var(--t1);margin:0;padding:28px 16px 60px;font-size:16px;line-height:1.7}
+  .wrap{max-width:920px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 6px}
+  .sub{color:var(--t2);font-size:14px;margin-bottom:18px}
+  .spine{background:var(--card);border:2px solid var(--main);border-radius:12px;padding:16px 20px;font-size:17px;font-weight:bold;margin-bottom:10px}
+  .spine span{color:var(--main);margin:0 4px}
+  .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--t2);margin:10px 0 22px}
+  .tag{display:inline-block;font-size:12px;font-weight:normal;border-radius:4px;padding:0 6px;color:#fff;line-height:20px;white-space:nowrap;vertical-align:1px}
+  .said{background:var(--said)}.fact{background:var(--fact)}.sug{background:var(--sug)}.guess{background:var(--guess)}.none{background:var(--none)}
+  .layer{background:var(--card);border-radius:12px;padding:18px 22px;box-shadow:0 1px 3px #0000000f;border-left:6px solid var(--main)}
+  .layer h2{font-size:19px;margin:0 0 4px;display:flex;gap:10px;align-items:baseline}
+  .layer h2 i{font-style:normal;color:var(--main);font-size:22px}
+  .say{font-size:17px;margin:2px 0 10px}
+  .arrow{text-align:center;color:var(--main);font-size:22px;line-height:30px}
+  table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0 4px}
+  th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+  th{color:var(--t2);font-weight:normal;font-size:13px;white-space:nowrap}
+  td.num{text-align:right;white-space:nowrap}
+  h3{font-size:16px;margin:18px 0 4px;padding-top:12px;border-top:1px dashed var(--line)}
+  h3:first-of-type{border-top:none;padding-top:0;margin-top:8px}
+  ul{margin:6px 0;padding-left:22px}
+  .weak{color:var(--none);font-weight:bold}
+  .open{border-left-color:var(--none)}
+  .foot{color:var(--t2);font-size:13px;margin-top:22px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>卡池与角色投放方案</h1>
+<div class="sub">最近更新 2026-12-08 · 讨论稿,数值未定</div>
+
+<div class="spine">坑太深,玩家追不动<span>→</span>调整现有投放<span>→</span>一个时间段推一个体系<span>→</span>体系内分先后<span>→</span>具体做法<span>→</span>钱</div>
+
+
+<div class="layer">
+  <h2><i>①</i>问题</h2>
+  <div class="say">PT 角色养满需要大量碎片,当前推出的频率远高于竞品,玩家追不动游戏释放的坑深。</div>
+  <h3>养满一只要多少碎片</h3>
+  <div class="say">养满一只帕萌,需要 <b>975</b> 碎片。</div>
+  <ul>
+    <li>每级的消耗是固定值。</li>
+    <li>后 10 级占了 800 个,是总量的 82%。</li>
+    <li>按现有礼包每美元 2~3.5 个信物算,养满一只约 280~490 美元;一个体系 7 只是 6,825 个,约 1,950~3,400 美元。</li>
+    <li>现在约 2.2 天推一只(8 周 25 只),要跟上就得每天拿到约 435 个信物;每日特惠一键一只一天给 13 个。</li>
+  </ul>
+  <h3>第一个赛季开始前,一共推了多少只</h3>
+  <table>
+    <tr><th>游戏</th><th>一共推了几只</th><th>这段多长</th><th>同样前 8 周</th></tr>
+    <tr><td>PT</td><td><b>25 只</b> UR</td><td>8 周(S0 3 周 9 只,王战 5 周 16 只)</td><td>25 只</td></tr>
+    <tr><td>Last War</td><td><b>约 15 位</b>英雄</td><td>约 100~120 天</td><td>约 10 位</td></tr>
+  </table>
+  <ul><li>Last War 的数来自玩家攻略,只有一处来源,赛季开启日是估的。</li></ul>
+  <h3>玩家追不追得动</h3>
+  <ul><li>推出来的角色,不少玩家拿到了也没上阵;玩家手里的 UR 各升到几星还没统计。</li></ul>
+</div>
+<div class="arrow">↓</div>
+
+<div class="layer">
+  <h2><i>②</i>所以</h2>
+  <div class="say">调整现有的投放。</div>
+  <table>
+    <tr><th>方向</th><th>意思</th><th>落到哪</th></tr>
+    <tr><td>把坑收窄</td><td>同一段时间里,要玩家追的角色变少</td><td>第 ③、④ 层</td></tr>
+    <tr><td>让玩家追得动</td><td>同样的投入,换到的碎片更多、更确定</td><td>第 ⑤ 层</td></tr>
+  </table>
+  <div>判断每个做法的标准只有一句:它要么让坑变浅,要么让玩家追得更动。</div>
+</div>
+<div class="arrow">↓</div>
+
+<div class="layer">
+  <h2><i>③</i>怎么调</h2>
+  <div class="say">调整成一个时间段,推一个体系。</div>
+  <ul>
+    <li><b>时间段:</b>开服约前 50 天是第一段,之后一个赛季一段。</li>
+    <li><b>体系:</b>能凑成一支队的一套角色。现在按系别排:水 → 地 → 电 → 火。</li>
+    <li><b>为什么成体系推:</b>散着推,每只都要追,坑没变浅;成体系推,追的那几只能凑成一支队,养了就用得上。</li>
+  </ul>
+</div>
+<div class="arrow">↓</div>
+
+<div class="layer">
+  <h2><i>④</i>体系内分先后</h2>
+  <div class="say">一个体系 5 只起、拓到 7 只;分四步推(四步是建议)</div>
+  <table>
+    <tr><th>步</th><th>玩家的目标</th><th>推哪几只</th></tr>
+    <tr><td>起队</td><td>有 4 只同系</td><td>基础 4 只</td></tr>
+    <tr><td>成队</td><td>凑满 5 只,同系加成 20%</td><td>领袖 1 只</td></tr>
+    <tr><td>拓位</td><td>第 6、7 只,加成 25%</td><td>拓位 1~2 只</td></tr>
+    <tr><td>收尾</td><td>这一队封顶</td><td>神将 1 只</td></tr>
+  </table>
+  <div>同系 5 只加成 20%、6 只以上 25%。</div>
+</div>
+<div class="arrow">↓</div>
+
+<div class="layer">
+  <h2><i>⑤</i>具体做法</h2>
+  <div class="say">三件事:混池、主推体系的口子、碎片怎么给。</div>
+
+  <h3>一、混池:为什么做</h3>
+  <table>
+    <tr><th>理由</th><th>说明</th><th>站不站得住</th></tr>
+    <tr><td>不推的角色要有地方放</td><td>一个时间段只推一个体系以后,已上线的 55 只里当期不推的不能凭空消失:SR、SSR 要去营地上岗,推过的 UR 要能补齐</td><td>站得住</td></tr>
+    <tr><td>放在那里不能变成坑</td><td>混池不弹窗、不排期、不出单只礼包、不产主推角色的碎片;玩家顺手拿,不用追</td><td>站得住</td></tr>
+    <tr><td>少被推的角色随时能拿</td><td>最早的理由:按赛季推以后,玩家会少被推很多角色</td><td><span class="weak">站不住了</span>:已定"后面要主推的 UR 混池完全不放",这些角色轮到之前拿不到</td></tr>
+  </table>
+  <ul>
+    <li><b>里面放什么:</b>SR、SSR(23 只)和前面时间段推过的 UR。四个时间段依次 23、30、37、43 只,第一段没有 UR。</li>
+    <li><b>它不解决"坑太深":</b>它只保证收窄以后,剩下的角色不添乱。</li>
+  </ul>
+
+  <h3>二、主推体系的口子:谁从哪拿</h3>
+  <table>
+    <tr><th>谁</th><th>本体从哪来</th><th>升星碎片从哪来</th></tr>
+    <tr><td>不花钱</td><td>起步整只送(登录、捕捉);领袖和拓位靠活动兑换攒</td><td>大世界每天少量;限时活动兑换,体系内自己选</td></tr>
+    <tr><td>小额</td><td>再加首充送的 1 只</td><td>每日特惠 0.99 美元档</td></tr>
+    <tr><td>中额</td><td>再加 VIP 礼包的 1 只</td><td>BP(给这一段的领袖);每日特惠一键</td></tr>
+    <tr><td>大额</td><td>小卡池直接抽齐</td><td>99.99 美元的专属信物礼包;小卡池</td></tr>
+  </table>
+  <div>整张表是建议,待定。口子跟着第 ④ 层的四步开;没轮到的体系一条都不开;换段以后旧体系的口子保留,但不再弹窗。</div>
+
+  <h3>三、碎片怎么给</h3>
+  <ul>
+    <li>主推角色升星的碎片不靠混池;给多少是确定的口子为主,抽的口子为辅;碎片每只角色专属。</li>
+    <li>起步几只整只给,之后按碎片。</li>
+  </ul>
+  <table>
+    <tr><th>现有口子</th><th>花多少</th><th>拿到</th><th>每美元几个</th></tr>
+    <tr><td>每日特惠单档</td><td class="num">0.99 美元</td><td>指定一只的信物 1 个</td><td class="num">1</td></tr>
+    <tr><td>每日特惠一键</td><td class="num">4.99 美元</td><td>指定一只的信物 13 个</td><td class="num">2.6</td></tr>
+    <tr><td>传奇邀请函</td><td class="num">19.99 美元</td><td>指定一只的信物 70~72 个</td><td class="num">3.5~3.6</td></tr>
+    <tr><td>大额升星礼包</td><td class="num">99.99 美元</td><td>指定一只的信物 200 个</td><td class="num">2</td></tr>
+    <tr><td>转盘(抽)</td><td class="num">100 美元</td><td>碎片 20 个</td><td class="num">0.2</td></tr>
+  </table>
+  <div>按游戏内礼包内容算的;转盘一行是 6 月的比例。抽的口子是直购的十分之一左右。</div>
+</div>
+<div class="arrow">↓</div>
+
+<div class="layer">
+  <h2><i>⑥</i>钱</h2>
+  <div class="say">少卖的那些只,靠玩家在这一套上养得更深来补。这一条是推断,还没量过。</div>
+  <ul>
+    <li>现在每只 UR 的收入大半集中在主推它的那一周。</li>
+    <li>主推的周少了以后,钱补不补得上,没量过。</li>
+  </ul>
+</div>
+<div class="arrow">↓</div>
+
+<div class="layer open">
+  <h2><i>?</i>还空着的</h2>
+  <ul>
+    <li><b>坑多深:</b>养满一只 UR 要 975 个信物已查到;神将、神话帕萌要多少没取。</li>
+    <li><b>追得动多少:</b>一个时间段里各口子给多少碎片没定;玩家现在 UR 平均升到几星没取过。这两个数不知道,"一个时间段 7 只"是多是少判断不了。</li>
+    <li><b>不花钱的人养到哪:</b>一个时间段结束时,不花钱的人这一套养到什么程度算合适,没定。各口子给多少要从它往上推。</li>
+    <li><b>转盘留不留:</b>它的性价比是直购的十分之一,没定。</li>
+    <li><b>旧体系去哪:</b>换段后上一套变成第二、三支出征小队是建议;第四段没有第四支队时怎么办没想清。</li>
+    <li><b>现有玩法的奖励:</b>圣地、祭坛、巡逻现在免费给整只 UR,收进混池以后它们拿什么当奖励,没想。</li>
+  </ul>
+</div>
+
+
+<div class="layer" style="margin-top:22px;border-left-color:#8c8c8c"><h2>更新记录</h2><table><tr><th>日期</th><th>改了什么</th></tr><tr><td style="white-space:nowrap">2026-12-08</td><td>第一版:六层逻辑(问题 → 调整投放 → 一个时间段推一个体系 → 体系内分先后 → 具体做法 → 钱);补了养满一只 UR 要 975 个信物</td></tr></table></div>
+</div>
+</body>
+</html>
